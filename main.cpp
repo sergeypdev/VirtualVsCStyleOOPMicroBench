@@ -69,7 +69,7 @@ BENCHMARK(BM_virtual_calls)->DenseRange(0, 1000000, 200000);
 
 struct CStyleBase {
   void (*DoSomeStuff)(CStyleBase *This);
-  int Data;
+  int Data = 0;
 };
 
 static void CDoSomeStuff1(CStyleBase *This) { This->Data += 1; }
